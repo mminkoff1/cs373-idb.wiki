@@ -65,26 +65,24 @@ Here is an example of looking for all games:
         {
           "id": 1234,
           "title": "Test game",
-          "number of players": "2",
+          "publisher": "Company 1",
           "theme": "Action",
           "year published": "2000",
-          "average player score": "1234",
-          "systems": "systems"
+          "average player score": "1234"
         },
         {
           "id": 1235,
           "title": "Tester game",
-          "number of players": "1",
+          "publisher": "Company 2",
           "theme": "Adventure",
           "year published": "2000",
-          "average player score": "1234",
-          "systems": "systems"
+          "average player score": "1234"
         }
       ]
     }
 
 ### To Search Our Database for a Specific Game/Publisher/Genre
-Here is an example of looking for all games:
+Here is an example of looking for a specific game:
 
     Response
     200
@@ -99,11 +97,10 @@ Here is an example of looking for all games:
         {
           "id": 1234,
           "title": "Test game",
-          "number of players": "2",
+          "publisher": "Company 1",
           "theme": "Action",
           "year published": "2000",
-          "average player score": "1234",
-          "systems": "systems"
+          "average player score": "1234"
         }
       ]
     }
