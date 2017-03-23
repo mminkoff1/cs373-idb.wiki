@@ -1,3 +1,4 @@
+##Overview
 For our front-end presentation, we use Bootstrap, AngularJS, CSS, HTML, and Javascript. The bulk of our base design was built with Bootstrap default settings with some custom CSS used on the splash page. AngularJS was used to add the functionality of the sorting and filtering of the queries for the Games, Genre, and Publisher look ups.
 
 ## Bootstrap Implementation
@@ -5,3 +6,5 @@ Bootstrap was used for all of our pages due to its ease of use and its ability t
 
 ## AngularJS Implementation
 AngularJS was used for our sorting functionality for the tables after a query. 
+
+This page will be updated throughout the project as we continue to add additional functionality to the website.
