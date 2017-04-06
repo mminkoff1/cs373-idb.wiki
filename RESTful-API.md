@@ -176,7 +176,7 @@ Here is an example of looking for all characters:
           "id": 1,
           "name": "Name 1",
           "gender": "female",
-          "franchise": "CompanyA"
+          "franchise": "Franchise A"
           "location": "In Game Location",
           "first game": "Game A"
         },
@@ -184,7 +184,7 @@ Here is an example of looking for all characters:
           "id": 2,
           "name": "Name 2",
           "gender": "male",
-          "franchise": "CompanyB"
+          "franchise": "Franchise B"
           "location": "In Game Location",
           "first game": "Game B"
         }
@@ -208,9 +208,119 @@ Here is an example of looking for a specific character:
           "id": 1,
           "name": "Name 1",
           "gender": "female",
-          "franchise": "CompanyA"
+          "franchise": "Franchise A"
           "location": "In Game Location",
           "first game": "Game A"
         }
+      ]
+    }
+
+### To Search Our Database for a Specific Game with a list of character(s)
+Here is an example of looking for a specific game with a list of character(s):
+
+    Response
+    200
+
+    Headers
+    Content-Type:application/json
+
+    Body
+
+    {
+      "Character": [
+        {
+          "id": 1,
+          "name": "Name 1",
+          "gender": "female",
+          "franchise": "Franchise A"
+          "location": "In Game Location",
+          "first game": "Game A"
+        }
+      ],
+      "Game":[
+        {
+          "id": 1234,
+          "title": "Test game",
+          "publisher": "Company 1",
+          "theme": "Action",
+          "year published": "2000",
+          "average player score": "1234"
+        }
+      ]
+    }
+
+### To Search Our Database for a Specific Game with a list of publisher(s)
+Here is an example of looking for a specific game with a list of publisher(s):
+
+    Response
+    200
+
+    Headers
+    Content-Type:application/json
+
+    Body
+
+    {
+      "Publisher": [
+        {
+          "id": 642,
+          "title": "testcompany1",
+          "year founded": "2000",
+          "country": "country A",
+          "website": "testweb.com",
+          "number of games": 12
+        }  
+      ],
+      "Game":[
+        {
+          "id": 1234,
+          "title": "Test game",
+          "publisher": "Company 1",
+          "theme": "Action",
+          "year published": "2000",
+          "average player score": "1234"
+        }
+      ]
+    }
+
+### To Search Our Database for a Specific Publisher with a list of game(s)
+Here is an example of looking for a specific game with a list of game(s):
+
+    Response
+    200
+
+    Headers
+    Content-Type:application/json
+
+    Body
+
+    {
+      "Games": [
+        {
+          "id": 1234,
+          "title": "Test game",
+          "publisher": "Company 1",
+          "theme": "Action",
+          "year published": "2000",
+          "average player score": "1234"
+        },
+        {
+          "id": 1345,
+          "title": "Test game2",
+          "publisher": "Company 1",
+          "theme": "Action",
+          "year published": "2004",
+          "average player score": "1432"
+        }  
+      ],
+      "Publisher":[
+        {
+          "id": 642,
+          "title": "testcompany1",
+          "year founded": "2000",
+          "country": "country A",
+          "website": "testweb.com",
+          "number of games": 12
+        } 
       ]
     }
