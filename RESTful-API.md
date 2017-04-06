@@ -14,7 +14,7 @@ https://igdb.github.io/api/about/welcome/
 These APIs will give us information on the following categories: TODO: need?
 
 ## Examples of the Future
-Our API will allow you to search through our entire database, bring up a list of all our games, genres, and publishers, and even allow you to search through specific games, genres, and publishers. Below are a few examples of how this will look:
+Our API will allow you to search through our entire database, bring up a list of all our games, characters, and publishers, and even allow you to search through specific games, genres, and publishers. Below are a few examples of how this will look:
 
 ### To Search Through Our Entire Database
 
@@ -41,15 +41,15 @@ Our API will allow you to search through our entire database, bring up a list of
           "image": "image source"
         },
         {
-          "type": "Genre",
-          "title": "Test Genre",
-          "route": "/genre/1234",
-          "image": "image source"
+          "type": "Character",
+          "name": "PersonA",
+          "route": "/characters/1234",
+          "image": "image source"  
         }
       ]
     }
 
-### To Search Our Database for a List of Games/Publishers/Genres
+### To Search Our Database for a List of Games/Publishers/Characters
 Here is an example of looking for all games:
 
     Response
@@ -81,7 +81,7 @@ Here is an example of looking for all games:
       ]
     }
 
-### To Search Our Database for a Specific Game/Publisher/Genre
+### To Search Our Database for a Specific Game/Publisher/Characters
 Here is an example of looking for a specific game:
 
     Response
