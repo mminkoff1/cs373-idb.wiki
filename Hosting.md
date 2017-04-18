@@ -11,3 +11,6 @@ After this, we had to link Google cloud with our Github repository so we could e
 ## Flask
 
 Over all, Google provided a fantastic interface for hosting and developing our website. Google also provided us with default Flask environment in order for us to jump right in to the python microframework. We could use Flask to layout our website in certain directories in order for each link to follow the right path. Using Flask, we had our main.py file on Google Cloud that would dictate exactly where each link would go, including truncating the .html part of all the links. Also, inside of our app directory, we could set up a static and templates folder. The static folder held css, images, and javascript which were all served statically thanks to GCP. Templates included our HTML files that could easily reference any static files it needed to. Using these default folders, the layout of our website was easily designed and deployed.
+
+# Connecting to Database
+With Google Cloud Platform, connecting to PostGreSQL requires a flex environment that uses SQLAlchemy to create a database connection rather than an engine import. To do this we create an app that connects to the database so that we can create a session to query, insert, or delete entries in our database.
